@@ -2,7 +2,7 @@
 - 👀 I’m interested in deep learning and medical image analysis
 - 🌱 I’m currently learning medical image processing
 - 💞️ I’m looking to collaborate on deep learning and multi-GPU acceleration
-- 📫 Please contact me via the following email: yufu_2020@yeah.net
+- 📫 Please contact me via the following email: fuyu@ouc.edu.cn
 
 <!---
 DLFu/DLFu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
